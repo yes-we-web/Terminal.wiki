@@ -5,7 +5,10 @@ Here, you find the terminal commands on linux ubuntu
 
 
 ## 1) Directory and file management commands 
-
+```ls``` => list
+```cd``` => changement directory
+```mkdir```
+```mv```
 ## 2)Search commands
 dfhfghhf
 ## 3)Editing commands
