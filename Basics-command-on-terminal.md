@@ -7,7 +7,7 @@ Here, you find the terminal commands on linux ubuntu
 ## 1) Directory and file management commands
 
 ## 2)Search commands
-
+grep
 ## 3)Editing commands
 
 ## 4)Print and conversion commands
