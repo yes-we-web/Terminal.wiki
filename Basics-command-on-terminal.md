@@ -5,7 +5,7 @@ Here, you find the terminal commands on linux ubuntu
 
 
 ## 1) Directory and file management commands 
-```ls``` => list
+```ls``` => list <br>
 ```cd``` => changement directory
 ```mkdir```
 ```mv```
