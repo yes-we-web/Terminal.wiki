@@ -1,5 +1,5 @@
 # How custom Terminal Welcome using Figlet:
-[tuto]: https://www.youtube.com/watch?v=yz6n8TJgvLk&t=54s
+[tuto](https://www.youtube.com/watch?v=yz6n8TJgvLk&t=54s)
 
 1/ Install figlet:
 ```
