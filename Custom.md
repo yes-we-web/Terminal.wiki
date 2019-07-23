@@ -1,5 +1,5 @@
 # How custom Terminal Welcome using Figlet:
-[TUTO YOUTUBE](https://www.youtube.com/watch?v=yz6n8TJgvLk&t=54s) :movie_camera: 
+:movie_camera: [TUTO YOUTUBE](https://www.youtube.com/watch?v=yz6n8TJgvLk&t=54s) :movie_camera: 
 
 **1/ Install *figlet*:**
 ```
