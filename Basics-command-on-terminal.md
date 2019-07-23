@@ -7,6 +7,12 @@ Here, you find the terminal commands on linux ubuntu
 comande liste
 ```
 ls
+mohamed@pc-mohamed:~$ ls
+Desktop    firefox       package-lock.json  sites      Videos
+Documents  Music         Pictures           snap
+Downloads  node_modules  Public             Templates
+ 
+
 ```
 ## 2)Search commands
 ```
