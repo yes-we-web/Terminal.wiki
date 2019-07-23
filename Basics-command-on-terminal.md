@@ -4,7 +4,9 @@ Here, you find the terminal commands on linux ubuntu
 # The basics commands of Linux
 
 ##  1) Directory and file management commands
-
+```
+ls
+```
 ## 2)Search commands
 ```
 grep
