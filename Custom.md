@@ -5,12 +5,12 @@
 ```
 sudo apt-get install figlet
 ```
-2/choose a font:
+**2/choose a *font*:**
 ```
 showfigfonts "text"
 ```
 
-3/Open and add command in .bashrc:
+**3/*Open* and add *command* in *.bashrc*:**
 ```
 code bashrc
 ```
@@ -20,4 +20,4 @@ figlet -f "your font" "text"
 ```
 (save .bashrc)
 
-4/Open new terminal
+**4/*Open* new *terminal***
