@@ -21,3 +21,4 @@ figlet -f "your font" "text"
 (save .bashrc)
 
 **4/Open new terminal**
+---
