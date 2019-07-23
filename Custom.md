@@ -14,10 +14,10 @@ showfigfonts "text"
 ```
 code bashrc
 ```
-(in .bashrc)
+-(in .bashrc)
 ```
 figlet -f "your font" "text"
 ```
-(save .bashrc)
+-(save .bashrc)
 
 **:four: Open new terminal**
