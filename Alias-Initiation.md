@@ -1,4 +1,4 @@
-Les alias sont des raccourcis de commande répétitives ou encore très longues à taper sur le terminal.
-De ce fait il est possible de faire nos alias dans deux fichiers cachés qui se trouve dans nos dossier personnel:
-Dans le fichier .bashrc juste après la ligne "some more ls aliases"
-Ou alors dans un fichier que l'on créer (mon dossier se nomme .aliases).
+Aliases are repetitive command shortcuts or very long typing on the terminal.
+Therefore it is possible to make our aliases in two hidden files which is in our personal file:
+In the .bashrc file just after the line "some more ls aliases"
+Or in a file that we create (my file is called .aliases).
