@@ -2,8 +2,9 @@
 https://www.youtube.com/watch?v=yz6n8TJgvLk&t=54s
 
 1/ Install figlet:
-'sudo apt-get install figlet'
-
+```
+sudo apt-get install figlet
+```
 2/choose a font:
 showfigfonts "text"
 
