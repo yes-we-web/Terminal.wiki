@@ -71,3 +71,26 @@ maj
 
 :bowtie: **Tips** This will reload the list of packages before updating. :bowtie: 
 
+if you want to see all the aliases that we could do, just type:
+```
+alias
+```
+
+We can also add temporary **aliases**, for this we just have to type as if we were on his alias file but in the terminal, for example:
+```
+alias maj = 'upd && upg'
+```
+
+until you close your terminal, you can use this command:
+```
+maj
+```
+Finally to remove the alias of the current session of the terminal, simply enter:
+```
+unalias my_alias
+```
+
+To resume the example, above:
+```
+unalias maj
+```
