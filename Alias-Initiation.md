@@ -94,3 +94,9 @@ To resume the example, above:
 ```
 unalias maj
 ```
+
+I hope that this little introduction to aliases will have served you.
+
+Antoine Goncalves.
+
+:wave: :wave: 
