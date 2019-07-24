@@ -1,10 +1,10 @@
 ## Here, you find the terminal commands on linux ubuntu
 
 
-# The basics commands of Linux
+## The basics commands of Linux
 
 
-_***:one: Directory and file management commands***_
+_**:one: Directory and file management commands**_
 
 - **pwd**
 - **ls**
