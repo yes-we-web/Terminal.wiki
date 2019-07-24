@@ -17,6 +17,25 @@ Here, you find the terminal commands on linux ubuntu
 
 ## 3)Editing commands
 
+```more```
+```less```
+```cat```
+```head```
+```tail```
+```touch```
+```vi```
+```sed```
+```emacs```
+```tee```
+```colrm```
+```cut```
+```tr```
+```cmp```
+```diff```
+```troff```
+```nroff```
+```groff```
+
 ## 4)Print and conversion commands
 
 ## 5)Other commands
