@@ -4,7 +4,7 @@ Here, you find the terminal commands on linux ubuntu
 # The basics commands of Linux
 
 
-## _Directory and file management commands_
+## __Directory and file management commands__
 ```ls => list``` <br>
 ```cd => changement directory``` <br>
 ```mkdir``` <br>
