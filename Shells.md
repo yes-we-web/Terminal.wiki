@@ -9,10 +9,6 @@ C'est ça, en effet. Voici les noms de quelques-uns des principaux shells qui ex
 * bash : Bourne Again Shell. Une amélioration du Bourne Shell, disponible par défaut sous Linux et Mac OS X.
 * zsh : Z Shell. Shell assez récent reprenant les meilleures idées de bash, ksh et tcsh.
 
-
-### Bash
-### Zsh
-
 ## _Bash_
 
 
