@@ -46,7 +46,7 @@ You can find many **aliases** on the internet, which you can reuse and change th
 
 To do this you have to go to your alias folder and then create an alias, for example:
 ```
-alias upd ='sudo apt update'
+alias upd='sudo apt update'
 ```
 
 then you have to type in a terminal simply:
