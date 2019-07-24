@@ -9,7 +9,7 @@ Here, you find the terminal commands on linux ubuntu
 - **pwd**
 - **ls**
 - **cd**
-  - cd ..
+  - cd .. => répertoire parent
   - cd ~
   - cd -
   - cd /
