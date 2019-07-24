@@ -7,8 +7,17 @@ Here, you find the terminal commands on linux ubuntu
 ## Directory and file management commands
 ```ls => list``` <br>
 ```cd => changement directory``` <br>
-```mkdir``` <br>
-```mv```
+```mkdir ==>``` <br>
+```mv ==>``` <br>
+```rmdir ==> ```<br>
+```rm ==>``` <br>   
+```cp ==>``` <br>
+
+
+
+
+
+
 ## Search commands
 
 - **grep** => To search for a file that contains a sentence or a string of characters
