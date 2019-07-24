@@ -38,5 +38,17 @@ Here, you find the terminal commands on linux ubuntu
 
 ## 4)Print and conversion commands
 
+```lp```
+```lpr```
+```lpc```
+```lpq```
+```lprm```
+```gs```
+```gv```
+```a2ps```
+```wvHtml```
+```sox```
+
+
 ## 5)Other commands
 
