@@ -22,7 +22,7 @@ figlet -f "your font" "text"
 
 **:four: Open new terminal**
 
-#How to custom Terminal Opening using Yakuake:   
+# How to custom Terminal Opening using Yakuake:   
 :movie_camera: [TUTO YOUTUBE](https://www.youtube.com/watch?v=NDeWaaZMj3s) :movie_camera: 
  
 **:one: Install *yakuake*:**
