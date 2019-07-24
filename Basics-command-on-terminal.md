@@ -17,24 +17,24 @@ Here, you find the terminal commands on linux ubuntu
 
 ## Editing commands
 
-**more**
-```less```
-```cat```
-```head```
-```tail```
-```touch```
-```vi```
-```sed```
-```emacs```
-```tee```
-```colrm```
-```cut```
-```tr```
-```cmp```
-```diff```
-```troff```
-```nroff```
-```groff```
+- **more**
+- **less**
+- **cat**
+- **head**
+- **tail**
+- **touch**
+- **vi**
+- **sed**
+- **emacs**
+- **tee**
+- **colrm**
+- **cut**
+- **tr**
+- **cmp**
+- **diff**
+- **troff**
+- **nroff**
+- **groff**
 
 ## Print and conversion commands
 
