@@ -60,7 +60,7 @@ _**:four: Print and conversion commands**_
 - **sox**
 
 
-_**:five:## Other commands**_
+_**:five: Other commands**_
 
 - **cal**
 - **date**
