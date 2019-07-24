@@ -39,14 +39,14 @@ alias name_of_your_alias="order your alias"
 
 So that your alias can work after adding in the files `.bashrc` or `.aliases`, it is necessary to leave terminal and to restart it, or to enter the command : 
 ```
-source ~ / .bashrc
+source ~/.bashrc
 ```
 
 You can find many **aliases** on the internet, which you can reuse and change the name to your own sauce.
 
 To do this you have to go to your alias folder and then create an alias, for example:
 ```
-alias upd = 'sudo apt update'
+alias upd ='sudo apt update'
 ```
 
 then you have to type in a terminal simply:
@@ -58,11 +58,11 @@ upd
 
 One can also cumulate the aliases. For example :
 ```
-alias upd = 'sudo apt update'
+alias upd='sudo apt update'
 
-alias upg = 'sudo apt upgrade'
+alias upg='sudo apt upgrade'
 
-alias maj = 'upd && upg'
+alias maj='upd && upg'
 ```
 So we enter in the terminal : 
 ```
@@ -78,7 +78,7 @@ alias
 
 We can also add temporary **aliases**, for this we just have to type as if we were on his alias file but in the terminal, for example:
 ```
-alias maj = 'upd && upg'
+alias maj='upd && upg'
 ```
 
 until you close your terminal, you can use this command:
