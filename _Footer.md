@@ -1,1 +1,1 @@
-Find me in [Linkedin](https://www.linkedin.com/in/fran%C3%A7oisparent/)
+Find Yes we Web team dev. in [Twitter](https://twitter.com/YesWeWebVT)
