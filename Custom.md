@@ -38,8 +38,8 @@ sudo apt-get install yakuake
 
 **:four: Autostart**
 
-1 Open Startup applications
-2 Click on Add
-3 Name: Yakuake
-4 Command: yakuake
-5 Comment: A drop-down terminal emulator 
+1. Open Startup applications
+2. Click on Add
+3. Name: Yakuake
+4. Command: yakuake
+5. Comment: A drop-down terminal emulator 
