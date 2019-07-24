@@ -24,6 +24,11 @@ No matter where you create your alias, the form remains the same, namely :
 ```
 alias name_of_your_alias='order your alias'
 ```
+
+:bowtie: **Tips** It is also possible to use *double quotation* marks : 
+```
+alias name_of_your_alias="order your alias"
+
 :bangbang: *Warning* :bangbang: There is no space between the name of the alias, the sign "=" and the order
 
 ### _**How to use them**_
