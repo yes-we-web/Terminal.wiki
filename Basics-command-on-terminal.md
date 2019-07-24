@@ -11,9 +11,9 @@ Here, you find the terminal commands on linux ubuntu
 ```mv```
 ## 2)Search commands
 
-```grep```
-```find```
-```locate```
+```grep```<br>
+```find```<br>
+```locate```<br>
 
 ## 3)Editing commands
 
