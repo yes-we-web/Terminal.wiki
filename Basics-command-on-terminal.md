@@ -4,18 +4,18 @@ Here, you find the terminal commands on linux ubuntu
 # The basics commands of Linux
 
 
-## 1) Directory and file management commands 
+## Directory and file management commands 
 ```ls => list``` <br>
 ```cd => changement directory``` <br>
 ```mkdir``` <br>
 ```mv```
-## 2)Search commands
+## Search commands
 
 :one: **grep** => To search for a file that contains a sentence or a string of characters<br>
 :two: **find** => Find a file by his name<br>
 :three: **locate** => To do a quick search using a database from the structure of your files<br>
 
-## 3)Editing commands
+## Editing commands
 
 **more**
 ```less```
@@ -36,7 +36,7 @@ Here, you find the terminal commands on linux ubuntu
 ```nroff```
 ```groff```
 
-## 4)Print and conversion commands
+## Print and conversion commands
 
 ```lp```
 ```lpr```
@@ -50,7 +50,7 @@ Here, you find the terminal commands on linux ubuntu
 ```sox```
 
 
-## 5)Other commands
+## Other commands
 
 ```cal```
 ```date```
