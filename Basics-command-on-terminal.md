@@ -5,18 +5,19 @@ Here, you find the terminal commands on linux ubuntu
 
 
 ## Directory and file management commands
-```ls => list``` <br>
-```cd => changement directory``` <br>
-```mkdir ==>``` <br>
-```mv ==>``` <br>
-```rmdir ==> ```<br>
-```rm ==>``` <br>   
-```cp ==>``` <br>
 
-
-
-
-
+- **pwd**
+- **ls**
+- **cd**
+  - cd ..
+  - cd ~
+  - cd -
+  - cd /
+- **cp**
+- **mv**
+- **mkdir**
+- **rmdir**
+- **rm**
 
 ## Search commands
 
@@ -47,23 +48,23 @@ Here, you find the terminal commands on linux ubuntu
 
 ## Print and conversion commands
 
-```lp```
-```lpr```
-```lpc```
-```lpq```
-```lprm```
-```gs```
-```gv```
-```a2ps```
-```wvHtml```
-```sox```
+- **lp**
+- **lpr**
+- **lpc**
+- **lpq**
+- **lprm**
+- **gs**
+- **gv**
+- **a2ps**
+- **wvHtml**
+- **sox**
 
 
 ## Other commands
 
-```cal```
-```date```
-```wc```
-```spell```
-```read```
+- **cal**
+- **date**
+- **wc**
+- **spell**
+- **read**
 
