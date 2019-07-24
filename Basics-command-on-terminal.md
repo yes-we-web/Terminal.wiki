@@ -12,7 +12,7 @@ Here, you find the terminal commands on linux ubuntu
 ## 2)Search commands
 
 ```grep```<br>
-```find```<br>
+```find => Chercher un fichier par son nom de fichier```<br>
 ```locate```<br>
 
 ## 3)Editing commands
