@@ -4,7 +4,7 @@ Here, you find the terminal commands on linux ubuntu
 # The basics commands of Linux
 
 
-## Directory and file management commands
+## __Directory and file management commands__
 
 - **pwd**
 - **ls**
