@@ -4,7 +4,7 @@
 # The basics commands of Linux
 
 
-___***:one: Directory and file management commands***___
+_***:one: Directory and file management commands***_
 
 - **pwd**
 - **ls**
