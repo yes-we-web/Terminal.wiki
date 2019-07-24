@@ -31,10 +31,10 @@ sudo apt-get install yakuake
 ```
 
 **:two: Open:**
-> Albert -> yakuake
+:point_right: Albert :point_right: yakuake
      
 **:three: Enjoy *Custom*:**
-> check settings     
+:point_right: check settings     
 
 **:four: Autostart**
 
