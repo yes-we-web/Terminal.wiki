@@ -18,7 +18,7 @@ _**:one: Directory and file management commands**_
 - **mkdir**
 - **rmdir**
 - **rm**
-
+---
 _**:two: Search commands**_
 
 - **grep** => To search for a file that contains a sentence or a string of characters
