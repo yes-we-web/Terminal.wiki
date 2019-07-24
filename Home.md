@@ -1,2 +1,2 @@
-#Welcome to the Terminal wiki! :hand:
-***
+# Welcome to the Terminal wiki! :hand:
+--------------------------------------
