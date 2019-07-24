@@ -52,3 +52,9 @@ Here, you find the terminal commands on linux ubuntu
 
 ## 5)Other commands
 
+```cal```
+```date```
+```wc```
+```spell```
+```read```
+
