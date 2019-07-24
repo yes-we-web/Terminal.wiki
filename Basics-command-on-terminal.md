@@ -13,7 +13,7 @@ Here, you find the terminal commands on linux ubuntu
 
 ```grep => Pour chercher un fichier qui contient une certaine phrase ou une suite de caractère```<br>
 ```find => Chercher un fichier par son nom de fichier```<br>
-```locate```<br>
+```locate => Pour faire une recherche rapide à l'aide d'une base de données issue de la structure de vos fichiers```<br>
 
 ## 3)Editing commands
 
