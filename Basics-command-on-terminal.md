@@ -12,8 +12,8 @@ Here, you find the terminal commands on linux ubuntu
 ## 2)Search commands
 
 **grep** => To search for a file that contains a sentence or a string of characters<br>
-```find => Find a file by his name```<br>
-```locate => To do a quick search using a database from the structure of your files```<br>
+**find** => Find a file by his name<br>
+**locate** => To do a quick search using a database from the structure of your files<br>
 
 ## 3)Editing commands
 
