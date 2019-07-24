@@ -4,7 +4,7 @@
 ## The basics commands of Linux
 
 
-_*:one: Directory and file management commands*_
+_**:one: Directory and file management commands**_
 
 - **pwd**
 - **ls**
@@ -19,13 +19,13 @@ _*:one: Directory and file management commands*_
 - **rmdir**
 - **rm**
 
-:two:## Search commands
+_**:two: Search commands**_
 
 - **grep** => To search for a file that contains a sentence or a string of characters
 - **find** => Find a file by his name
 - **locate** => To do a quick search using a database from the structure of your files
 
-:three:## Editing commands
+_**:three: Editing commands**_
 
 - **more**
 - **less**
@@ -46,7 +46,7 @@ _*:one: Directory and file management commands*_
 - **nroff**
 - **groff**
 
-:four:## Print and conversion commands
+_**:four: Print and conversion commands**_
 
 - **lp**
 - **lpr**
@@ -60,7 +60,7 @@ _*:one: Directory and file management commands*_
 - **sox**
 
 
-:five:## Other commands
+_**:five:## Other commands**_
 
 - **cal**
 - **date**
