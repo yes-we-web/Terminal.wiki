@@ -11,7 +11,7 @@ Here, you find the terminal commands on linux ubuntu
 ```mv```
 ## 2)Search commands
 
-```grep```<br>
+```grep => Pour chercher un fichier qui contient une certaine phrase ou une suite de caractère```<br>
 ```find => Chercher un fichier par son nom de fichier```<br>
 ```locate```<br>
 
