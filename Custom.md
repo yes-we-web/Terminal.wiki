@@ -21,6 +21,7 @@ figlet -f "your font" "text"
 - (save .bashrc)
 
 **:four: Open new terminal**
+* Ctrl+alt+t
 
 > :arrow_right: [Donovan RINGOT](https://github.com/DRINGOT) :arrow_left:
 
