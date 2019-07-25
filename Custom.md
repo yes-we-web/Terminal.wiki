@@ -22,6 +22,8 @@ figlet -f "your font" "text"
 
 **:four: Open new terminal**
 
+> :arrow_right: [Donovan RINGOT](https://github.com/DRINGOT) :arrow_left:
+
 # How to custom Terminal Opening using Yakuake:   
 :movie_camera: [TUTO YOUTUBE](https://www.youtube.com/watch?v=NDeWaaZMj3s) :movie_camera: 
  
@@ -44,6 +46,7 @@ sudo apt-get install yakuake
 4. Command: yakuake
 5. Comment: A drop-down terminal emulator 
 
+> :arrow_right: [Donovan RINGOT](https://github.com/DRINGOT) :arrow_left:
 
 # How to display the Matrix in your terminal:
 :movie_camera: [TUTO YOUTUBE](https://youtu.be/O0-0j1BD2qE) :movie_camera: 
@@ -82,3 +85,4 @@ sudo apt-get install cmatrix-font
  -r: rainbow mode
 ```
 
+> :arrow_right: [Donovan RINGOT](https://github.com/DRINGOT) :arrow_left:
