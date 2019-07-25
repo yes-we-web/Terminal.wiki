@@ -44,7 +44,8 @@ sudo apt-get install yakuake
 4. Command: yakuake
 5. Comment: A drop-down terminal emulator 
 
-#How to display the Matrix in your terminal:
+
+# How to display the Matrix in your terminal:
 :movie_camera: [TUTO YOUTUBE](https://youtu.be/O0-0j1BD2qE) :movie_camera: 
 
 **:one: Install *cmatrix*:**
@@ -58,8 +59,8 @@ sudo apt-get install cmatrix-font
 ```
   
 **:three: Use cmatrix**
--Start: `cmatrix`
--Stop: Ctrl+c
+*Start: `cmatrix`
+*Stop: Ctrl+c
       
 **:four: Mode:**
 ```
