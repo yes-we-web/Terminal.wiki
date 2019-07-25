@@ -43,3 +43,41 @@ sudo apt-get install yakuake
 3. Name: Yakuake
 4. Command: yakuake
 5. Comment: A drop-down terminal emulator 
+
+#How to display the Matrix in your terminal:
+:movie_camera: [TUTO YOUTUBE](https://youtu.be/O0-0j1BD2qE) :movie_camera: 
+
+**:one: Install *cmatrix*:**
+```
+sudo apt-get install cmatrix
+```
+
+**:two: Install *cmatrix-font*:**
+```
+sudo apt-get install cmatrix-font
+```
+  
+**:three: Use cmatrix**
+-Start: `cmatrix`
+-Stop: Ctrl+c
+      
+**:four: Mode:**
+```
+ -a: Asynchronous scroll
+ -b: Bold characters on
+ -B: All bold characters (overrides -b)
+ -f: Force the linux $TERM type to be on
+ -l: Linux mode (uses matrix console font)
+ -L: Lock mode (can be closed from another terminal)
+ -o: Use old-style scrolling
+ -h: Print usage and exit
+ -n: No bold characters (overrides -b and -B, default)
+ -s: "Screensaver" mode, exits on first keystroke
+ -x: X window mode, use if your xterm is using mtx.pcf
+ -V: Print version information and exit
+ -u delay (0 - 10, default 4): Screen update delay
+ -C [color]: Use this color for matrix (default green)
+    choose: green/red/blue/white/yellow/cyan/magenta
+ -r: rainbow mode
+```
+
