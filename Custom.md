@@ -59,8 +59,8 @@ sudo apt-get install cmatrix-font
 ```
   
 **:three: Use cmatrix**
-*Start: `cmatrix`
-*Stop: Ctrl+c
+* Start: `cmatrix`
+* Stop: Ctrl+c
       
 **:four: Mode:**
 ```
