@@ -8,3 +8,8 @@
 :movie_camera: [TUTO YOUTUBE](https://youtu.be/O0-0j1BD2qE) :movie_camera: 
 
 > :arrow_right: [Donovan RINGOT](https://github.com/DRINGOT) :arrow_left:
+
+# 4.How to Custom Terminal Welcome Part 2:
+:movie_camera: [TUTO YOUTUBE](https://www.youtube.com/watch?v=UJd5MldawBo) :movie_camera: 
+
+> :arrow_right: [Donovan RINGOT](https://github.com/DRINGOT) :arrow_left:
